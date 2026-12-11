@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Tria Prima Chronicles | Universe of I.M. Silva</title>
+    <style>
+        :root {
+            --bg-color: #0b0d10;
+            --card-bg: #14171d;
+            --accent-gold: #d4af37;
+            --accent-green: #3a7d44;
+            --accent-steam: #66c0f4;
+            --text-color: #e0e6ed;
+            --subtext-color: #9ba8b8;
+            --border-color: #232833;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 3.5rem 1rem 1.5rem;
+            max-width: 900px;
+        }
+
+        h1 {
+            color: var(--accent-gold);
+            font-size: 2.6rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        p.subtitle {
+            font-size: 1.15rem;
+            color: var(--subtext-color);
+            font-style: italic;
+            margin-bottom: 2rem;
+        }
+
+        .author-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .author-avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--accent-gold);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+            margin-bottom: 0.8rem;
+        }
+
+        .author-caption {
+            font-size: 0.9rem;
+            color: var(--accent-gold);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        main {
+            max-width: 900px;
+            width: 90%;
+            margin-bottom: 4rem;
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .pillar-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: border-color 0.3s;
+        }
+
+        .pillar-card:hover {
+            border-color: var(--accent-gold);
+        }
+
+        .pillar-card h2 {
+            color: var(--accent-gold);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .pillar-card p {
+            color: var(--subtext-color);
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .btn {
+            padding: 0.85rem 1.2rem;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 4px;
+            transition: transform 0.2s, filter 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.25);
+        }
+
+        .btn-primary {
+            background-color: var(--accent-gold);
+            color: #0b0d10;
+        }
+
+        .btn-steam {
+            background-color: #171a21;
+            color: var(--accent-steam);
+            border: 1px solid var(--accent-steam);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--text-color);
+            border: 1px solid var(--border-color);
+        }
+
+        .community-section {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .community-section h3 {
+            color: var(--accent-gold);
+            margin-bottom: 1rem;
+        }
+
+        .community-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 2.5rem 1rem;
+            text-align: center;
+            color: var(--subtext-color);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border-color);
+            width: 100%;
+        }
+
+        footer a {
+            color: var(--accent-gold);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The Tria Prima Chronicles</h1>
+        <p class="subtitle">An Alchemical Dark Fantasy Universe by I.M. Silva</p>
+
+        <div class="author-container">
+            <img src="imsilva.jpg" alt="I.M. Silva Logo" class="author-avatar">
+            <span class="author-caption">Created by I.M. Silva</span>
+        </div>
+    </header>
+
+    <main>
+        <div class="pillars-grid">
+            <!-- PILLAR 1: EXILIUM GAME -->
+            <div class="pillar-card">
+                <div>
+                    <h2>🎮 EXILIUM</h2>
+                    <p>A hardcore 2D Fungal-Plague Action RPG. Master the 7-step alchemical refinery, balance the Caput Mortuum Equilibrium, and survive alongside your spore-sensitive companion Zereus.</p>
+                </div>
+                <div class="btn-group">
+                    <a href="https://store.steampowered.com" target="_blank" class="btn btn-steam">Wishlist on Steam</a>
+                    <a href="https://youtube.com" target="_blank" class="btn btn-secondary">Watch Devlogs</a>
+                </div>
+            </div>
+
+            <!-- PILLAR 2: BOOKS -->
+            <div class="pillar-card">
+                <div>
+                    <h2>📚 THE 24-BOOK EPIC</h2>
+                    <p>Dive into the dark lore of Zavorra. From the Prima Materia series to the Caput Mortuum Era, follow the alchemical downfall and the 40 end stones of Jābir ibn Ḥayyān.</p>
+                </div>
+                <div class="btn-group">
+                    <a href="https://amazon.com" target="_blank" class="btn btn-primary">Read on Amazon</a>
+                    <a href="#reading-order" class="btn btn-secondary">View Reading Order</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- COMMUNITY SECTION -->
+        <div class="community-section">
+            <h3>Join the Alchemical Community</h3>
+            <div class="community-links">
+                <a href="https://discord.gg" target="_blank" class="btn btn-secondary">Discord Server</a>
+                <a href="https://youtube.com" target="_blank" class="btn btn-secondary">YouTube Channel</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Published by <strong>Equilibrium Media</strong></p>
+        <p>Contact: <a href="mailto:contact.equilibriummedia@gmail.com">contact.equilibriummedia@gmail.com</a></p>
+        <p style="margin-top: 0.5rem; opacity: 0.6;">&copy; 2027 Equilibrium Media / I.M. Silva. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
