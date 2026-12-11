@@ -4,12 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Tria Prima Chronicles | Universe of I.M. Silva</title>
+
+    <!-- Open Graph / Social Media Preview Meta Tags -->
+    <meta property="og:title" content="The Tria Prima Chronicles | Universe of I.M. Silva">
+    <meta property="og:description" content="Explore the dark alchemical universe of Exilium (ARPG) and the 24-book fantasy epic by I.M. Silva.">
+    <meta property="og:image" content="[suspicious link removed]">
+    <meta property="og:url" content="https://equilibriummedia.github.io/triaprimachronicles/">
+    <meta property="og:type" content="website">
+
     <style>
         :root {
             --bg-color: #0b0d10;
             --card-bg: #14171d;
             --accent-gold: #d4af37;
-            --accent-green: #3a7d44;
             --accent-steam: #66c0f4;
             --text-color: #e0e6ed;
             --subtext-color: #9ba8b8;
@@ -37,6 +44,7 @@
             text-align: center;
             padding: 3.5rem 1rem 1.5rem;
             max-width: 900px;
+            width: 100%;
         }
 
         h1 {
@@ -59,15 +67,16 @@
             flex-direction: column;
             align-items: center;
             margin-bottom: 2.5rem;
+            width: 100%;
         }
 
+        /* Displays image in full original resolution, responsive to screen width */
         .author-avatar {
-            width: 140px;
-            height: 140px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 2px solid var(--accent-gold);
-            box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+            max-width: 100%;
+            height: auto;
+            border-radius: 0;
+            border: none;
+            box-shadow: none;
             margin-bottom: 0.8rem;
         }
 
@@ -199,7 +208,7 @@
         <p class="subtitle">An Alchemical Dark Fantasy Universe by I.M. Silva</p>
 
         <div class="author-container">
-            <img src="imsilva.jpg" alt="I.M. Silva Logo" class="author-avatar">
+            <img src="imsilva.jpg" alt="I.M. Silva Emblem" class="author-avatar">
             <span class="author-caption">Created by I.M. Silva</span>
         </div>
     </header>
