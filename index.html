@@ -73,10 +73,11 @@
         /* Displays image in full original resolution, responsive to screen width */
         .author-avatar {
             max-width: 300%;
+            width: 100%;
             height: auto;
-            border-radius: 0;
-            border: none;
-            box-shadow: none;
+            border-radius: 4px;
+            border: 2px solid var(--accent-gold);
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
             margin-bottom: 0.5rem;
         }
 
@@ -102,7 +103,7 @@
 
         .pillar-card {
             background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
+            border: 1px solid var(--accent-gold);
             border-radius: 8px;
             padding: 2rem;
             display: flex;
